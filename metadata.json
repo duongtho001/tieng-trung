@@ -1,0 +1,7 @@
+{
+  "name": "Hanzi Quest",
+  "description": "A gamified Chinese language learning platform focusing on Hán tự, vocabulary, and phonetics through interactive challenges.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
